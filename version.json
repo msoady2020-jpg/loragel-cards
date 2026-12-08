@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 27,
+  "content_version": 30,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 184,
@@ -154,6 +154,30 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/rem_v1.zip",
       "sha256": "1e849284da619224a55de6247c53def616e86c679a0912abb8d66c5aebbe519c",
       "size_bytes": 525859
+    },
+    {
+      "key": "tsu",
+      "title": "كابتن ماجد",
+      "version": 28,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/tsu_v1.zip",
+      "sha256": "c9940699e139cb9edf5f37ebedc7c2496111241e5c40b55c088ed8cc7d019be4",
+      "size_bytes": 147668
+    },
+    {
+      "key": "sb",
+      "title": "سبونج بوب",
+      "version": 29,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sb_v1.zip",
+      "sha256": "178b8c39ab1fca8ec25659567d79a6b2b90f629af2b24db2d6d965a2ea869639",
+      "size_bytes": 310787
+    },
+    {
+      "key": "lt",
+      "title": "لوني تونز",
+      "version": 30,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/lt_v1.zip",
+      "sha256": "4623155c9c5a61219bdf06e38ccfc8f2389a21f8042556fecd8f410ec49f9fc4",
+      "size_bytes": 229155
     }
   ]
 }
