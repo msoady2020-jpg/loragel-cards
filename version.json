@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 50,
+  "content_version": 51,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 187,
@@ -234,6 +234,14 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/isl_v2.zip",
       "sha256": "35cda9c40237006b258164608359f1c91da878d295b0030415c8e3991b118fe8",
       "size_bytes": 893805
+    },
+    {
+      "key": "qad",
+      "title": "القادة",
+      "version": 51,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/qad_v1.zip",
+      "sha256": "aef68525ed25afe8fbb1549feeb1472607c29926e8c13f46ef9f8bd81f86e4e6",
+      "size_bytes": 483268
     }
   ]
 }
