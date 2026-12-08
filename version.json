@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 30,
+  "content_version": 33,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 185,
@@ -178,6 +178,30 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/lt_v1.zip",
       "sha256": "4623155c9c5a61219bdf06e38ccfc8f2389a21f8042556fecd8f410ec49f9fc4",
       "size_bytes": 229155
+    },
+    {
+      "key": "dino",
+      "title": "الديناصورات",
+      "version": 31,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dino_v1.zip",
+      "sha256": "2056314ac75e6f45295ed08bf151152ee307068918896652b881f27c8984d916",
+      "size_bytes": 656132
+    },
+    {
+      "key": "ani",
+      "title": "الحيوانات",
+      "version": 32,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ani_v1.zip",
+      "sha256": "1b3cbcd5f0a346c8f5df31d756854c83f8ec4446b30b94baa217610c79c01d1d",
+      "size_bytes": 767558
+    },
+    {
+      "key": "city",
+      "title": "مدن العالم",
+      "version": 33,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/city_v1.zip",
+      "sha256": "2bbed7dda50776db6e59ae0408e9ef27152b57e226a5a13723bdb41581d06904",
+      "size_bytes": 704645
     }
   ]
 }
