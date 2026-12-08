@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 60,
+  "content_version": 61,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 188,
@@ -318,10 +318,10 @@
     {
       "key": "gam",
       "title": "شخصيات الألعاب",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gam_v1.zip",
-      "sha256": "ed4a6e4d76139f6620005347312d87def277ecdee8fc82def1fc277dbbd0ece6",
-      "size_bytes": 773791
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gam_v2.zip",
+      "sha256": "edfcb755cf676051699a2e9fbd0770f084cbcf7fb456ddf491b299d9ec73788d",
+      "size_bytes": 782774
     }
   ]
 }
