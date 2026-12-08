@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 42,
+  "content_version": 43,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 187,
@@ -158,10 +158,10 @@
     {
       "key": "tsu",
       "title": "كابتن ماجد",
-      "version": 28,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/tsu_v1.zip",
-      "sha256": "c9940699e139cb9edf5f37ebedc7c2496111241e5c40b55c088ed8cc7d019be4",
-      "size_bytes": 147668
+      "version": 43,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/tsu_v2.zip",
+      "sha256": "ffbbbc9b91ab06eca703147bbd6c1f3c21714786a522ea655a7531200e48dd9f",
+      "size_bytes": 304796
     },
     {
       "key": "sb",
