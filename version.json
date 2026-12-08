@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 21,
+  "content_version": 24,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 184,
@@ -106,6 +106,30 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gum_v1.zip",
       "sha256": "24d3cdbcf2126ec917a227b29f4c3966bf1901f9eb799e830d167c3bec75ff85",
       "size_bytes": 517501
+    },
+    {
+      "key": "skm",
+      "title": "ساكاموتو دايز",
+      "version": 22,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/skm_v1.zip",
+      "sha256": "ebe87e87a988438c7dcf659b4902520df478b120aa9683f00a23c084a4fd52fc",
+      "size_bytes": 334106
+    },
+    {
+      "key": "lm",
+      "title": "البؤساء",
+      "version": 23,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/lm_v1.zip",
+      "sha256": "b8cb56aa0867a5976cf1e87c193ebc80e2b990e193510df5df424d080f6cc1ea",
+      "size_bytes": 3057942
+    },
+    {
+      "key": "kfp",
+      "title": "كونغ فو باندا",
+      "version": 24,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/kfp_v1.zip",
+      "sha256": "d0cda209c70b148fc534b61ac1447f93aac6262ce38b5b197ba0fc390172c54b",
+      "size_bytes": 469603
     }
   ]
 }
