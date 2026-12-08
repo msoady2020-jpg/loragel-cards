@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 56,
+  "content_version": 57,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 188,
@@ -46,50 +46,50 @@
     {
       "key": "ds",
       "title": "قاتل الشياطين",
-      "version": 14,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ds_v2.zip",
-      "sha256": "ce927051e637d1a295f77090708181fea7d920333f84aa9b2ba0f95b482d4575",
-      "size_bytes": 1111563
+      "version": 15,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ds_v3.zip",
+      "sha256": "1157ff012c23c021eb0ad768c94107942c3c5a0ae3547aa84045bca141e0ad32",
+      "size_bytes": 1106756
     },
     {
       "key": "aot",
       "title": "هجوم العملاق",
-      "version": 15,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/aot_v2.zip",
-      "sha256": "6aec8a4310cf75ba6d5bb839eefaec6096aa98208b1e90d950416bc62e30f53e",
-      "size_bytes": 868463
+      "version": 16,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/aot_v3.zip",
+      "sha256": "8536ec62bfda02a7f041e67280012ab35637e581717fafd3a33cbbc7bfdbe5c4",
+      "size_bytes": 865646
     },
     {
       "key": "drs",
       "title": "د. ستون",
-      "version": 16,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/drs_v2.zip",
-      "sha256": "fe764c22d769891def97458a5da4cae17eca9add46f292b9f6ea33e7537bb988",
-      "size_bytes": 731076
+      "version": 17,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/drs_v3.zip",
+      "sha256": "0aa617f45e1c305037aa216bad617f67a50a7c9bb2e2f071d9d067a403dbad84",
+      "size_bytes": 728853
     },
     {
       "key": "dragon",
       "title": "تنانين",
-      "version": 17,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dragon_v1.zip",
-      "sha256": "4569c3652d26ba1ca7db5ffe63873c16577adeecbe1722bc5f2fe95d56433a80",
-      "size_bytes": 2964118
+      "version": 18,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dragon_v3.zip",
+      "sha256": "f9452782239a36a86f49acf6a4b6d1bbd2b2a6e7aee840a070064aef804d3fa9",
+      "size_bytes": 2962973
     },
     {
       "key": "adv",
       "title": "وقت المغامرة",
-      "version": 18,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/adv_v1.zip",
-      "sha256": "d58e2a536fedcb20d2eb990f693844ab77610a68fc72b05007f3157aa7cf967d",
-      "size_bytes": 565277
+      "version": 19,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/adv_v3.zip",
+      "sha256": "541d2bbef2de53faa2e41875e91048ef2cfce5fd2682829a71b082be1ec440b0",
+      "size_bytes": 561483
     },
     {
       "key": "fma",
       "title": "فولميتال ألكيميست",
-      "version": 19,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/fma_v1.zip",
-      "sha256": "8092096422b831cab9ec9d54d0c2bb90c383cdd0a34f5d57f581336c042058d0",
-      "size_bytes": 3434057
+      "version": 20,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/fma_v3.zip",
+      "sha256": "8cf294150a10ded5063233dfdff73b4f592d25f6848038981ec669c6f1c37428",
+      "size_bytes": 3430342
     },
     {
       "key": "ang",
