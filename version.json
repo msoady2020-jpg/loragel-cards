@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 10,
+  "content_version": 16,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 184,
@@ -22,50 +22,50 @@
     {
       "key": "nar",
       "title": "ناروتو",
-      "version": 5,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/nar_v6.zip",
-      "sha256": "7376233fb5226df410028e41293d8dcd556a0f67387cf041aa784cdef4183646",
-      "size_bytes": 1861327
+      "version": 11,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/nar_v7.zip",
+      "sha256": "991f438f7835dc341f799609757a34f528e42833c50f5b455ae578fe8373e1d5",
+      "size_bytes": 1864015
     },
     {
       "key": "bc",
       "title": "بلاك كلوفر",
-      "version": 6,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bc_v1.zip",
-      "sha256": "b676ba395435d60b99f6aeebfd4ce570671d6f2db9be7957c9529127fc660696",
-      "size_bytes": 1583943
+      "version": 12,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bc_v2.zip",
+      "sha256": "6b3a63365b93d5ae7af36d65984d10a0c69126860f36377f8733b5ff106c8514",
+      "size_bytes": 1587495
     },
     {
       "key": "hxh",
       "title": "القناص",
-      "version": 7,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hxh_v1.zip",
-      "sha256": "0b321383a5c0c52972a38943d9aba08cbec595f44435d5562b73d3c5e0a308e5",
-      "size_bytes": 874539
+      "version": 13,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hxh_v2.zip",
+      "sha256": "916ab9a9f0474e5576c6af07fafaf97c1d82f4e7cb1ee0e32f198ce30e8d844e",
+      "size_bytes": 877089
     },
     {
       "key": "ds",
       "title": "قاتل الشياطين",
-      "version": 8,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ds_v1.zip",
-      "sha256": "dc7c25bef15456b0f2bc95cb1c197b7d4ed5eec78ba1f6200c817178dd74eaba",
-      "size_bytes": 1109762
+      "version": 14,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ds_v2.zip",
+      "sha256": "ce927051e637d1a295f77090708181fea7d920333f84aa9b2ba0f95b482d4575",
+      "size_bytes": 1111563
     },
     {
       "key": "aot",
       "title": "هجوم العملاق",
-      "version": 9,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/aot_v1.zip",
-      "sha256": "97b1270573ef0a8b129e35d581381d1d8452995b3558c093dd291ce2fa7645d0",
+      "version": 15,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/aot_v2.zip",
+      "sha256": "6aec8a4310cf75ba6d5bb839eefaec6096aa98208b1e90d950416bc62e30f53e",
       "size_bytes": 868463
     },
     {
       "key": "drs",
       "title": "د. ستون",
-      "version": 10,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/drs_v1.zip",
-      "sha256": "a60b15d77711859f97498800715ecf7cc4ccaed48815c072f4116b0d933ab8d6",
-      "size_bytes": 730995
+      "version": 16,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/drs_v2.zip",
+      "sha256": "fe764c22d769891def97458a5da4cae17eca9add46f292b9f6ea33e7537bb988",
+      "size_bytes": 731076
     }
   ]
 }
