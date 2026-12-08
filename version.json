@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 46,
+  "content_version": 47,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 187,
@@ -206,10 +206,10 @@
     {
       "key": "sci",
       "title": "العلماء",
-      "version": 36,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sci_v1.zip",
-      "sha256": "e52f59c01397d2d2be1f300b82d16ec6d0347d7738b6de57ec70e410cd3cd8cc",
-      "size_bytes": 539772
+      "version": 47,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sci_v2.zip",
+      "sha256": "2c0f7b0ad964088827f8786dc8fd9e63de2d6088204b1a71adaa46d230e7acaa",
+      "size_bytes": 612173
     },
     {
       "key": "nab",
