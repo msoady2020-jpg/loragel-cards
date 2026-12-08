@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "content_version": 36,
+  "content_version": 38,
   "content_updated_at": "2026-12-08",
   "app": {
-    "versionCode": 185,
-    "versionName": "5.125.8",
-    "apk_url": "https://github.com/msoady2020-jpg/loragel-cards/releases/download/v5.125.8/cardsinfo_v5.125.8.apk",
-    "sha256": "85f138b6ae0d7a0f2209cdc734304010d6f78365c4a993981436285db74b1749",
-    "size_bytes": 21514824,
+    "versionCode": 187,
+    "versionName": "5.125.10",
+    "apk_url": "https://github.com/msoady2020-jpg/loragel-cards/releases/download/v5.125.10/cardsinfo_v5.125.10.apk",
+    "sha256": "539761480b4cf9ff6fcb6850895775d0bb79d597aee08e208cd7bf3d2003638e",
+    "size_bytes": 21592846,
     "released_at": "2026-12-08"
   },
   "packages": [
@@ -210,6 +210,22 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sci_v1.zip",
       "sha256": "e52f59c01397d2d2be1f300b82d16ec6d0347d7738b6de57ec70e410cd3cd8cc",
       "size_bytes": 539772
+    },
+    {
+      "key": "nab",
+      "title": "النباتات",
+      "version": 37,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/nab_v1.zip",
+      "sha256": "aadef0372fe142479e458dd60a3941f62b44e54a8cc6833bc1567cb811758e14",
+      "size_bytes": 990033
+    },
+    {
+      "key": "hsh",
+      "title": "الحشرات",
+      "version": 38,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hsh_v1.zip",
+      "sha256": "40924cf7e8e9468ec8a7cace2258b295da4d6882b7227a58331cea5c92940a02",
+      "size_bytes": 509527
     }
   ]
 }
