@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "content_version": 51,
+  "content_version": 52,
   "content_updated_at": "2026-12-08",
   "app": {
-    "versionCode": 187,
-    "versionName": "5.125.10",
-    "apk_url": "https://github.com/msoady2020-jpg/loragel-cards/releases/download/v5.125.10/cardsinfo_v5.125.10.apk",
-    "sha256": "539761480b4cf9ff6fcb6850895775d0bb79d597aee08e208cd7bf3d2003638e",
-    "size_bytes": 21592846,
-    "released_at": "2026-12-08"
+    "versionCode": 188,
+    "versionName": "5.125.11",
+    "apk_url": "https://github.com/msoady2020-jpg/loragel-cards/releases/download/v5.125.11/cardsinfo_v5.125.11.apk",
+    "sha256": "395449486e2c9bc6bc704849338f170ef23e89769bf77ad69fbd9da9cf226763",
+    "size_bytes": 21539664,
+    "released_at": "2026-12-09"
   },
   "packages": [
     {
@@ -242,6 +242,14 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/qad_v1.zip",
       "sha256": "aef68525ed25afe8fbb1549feeb1472607c29926e8c13f46ef9f8bd81f86e4e6",
       "size_bytes": 483268
+    },
+    {
+      "key": "sah",
+      "title": "الصحابة والتابعين",
+      "version": 52,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sah_v3.zip",
+      "sha256": "15e43f7e627aa46db8d48cf82eb661f384550391464190e1f9ca0fd3c445881a",
+      "size_bytes": 3015997
     }
   ]
 }
