@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 55,
+  "content_version": 56,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 188,
@@ -30,18 +30,18 @@
     {
       "key": "bc",
       "title": "بلاك كلوفر",
-      "version": 12,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bc_v2.zip",
-      "sha256": "6b3a63365b93d5ae7af36d65984d10a0c69126860f36377f8733b5ff106c8514",
-      "size_bytes": 1587495
+      "version": 13,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bc_v3.zip",
+      "sha256": "0ed8fbd07337acf5e64b5b3fa208929c749a489544604fcbcf20d01524fa0d09",
+      "size_bytes": 1580799
     },
     {
       "key": "hxh",
       "title": "القناص",
-      "version": 13,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hxh_v2.zip",
-      "sha256": "916ab9a9f0474e5576c6af07fafaf97c1d82f4e7cb1ee0e32f198ce30e8d844e",
-      "size_bytes": 877089
+      "version": 14,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hxh_v3.zip",
+      "sha256": "da65e5d1360b2097e43ab130a34637f4dcc3176289d6871aff366f3cab2306a8",
+      "size_bytes": 872263
     },
     {
       "key": "ds",
