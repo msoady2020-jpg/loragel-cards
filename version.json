@@ -1,14 +1,19 @@
 {
   "schema_version": 1,
-  "content_version": 1,
+  "content_version": 2,
   "content_updated_at": "2026-12-08",
   "app": {
-    "versionCode": 180,
-    "versionName": "5.125.3",
-    "apk_url": "https://github.com/msoady2020-jpg/loragel-cards/releases/download/v5.125.3/cardsinfo_v5.125.3.apk",
-    "sha256": "e0c55b2418bae360d974125b9b936dfeb4ae26727bc9fd1dc09bb3d4702fdbcb",
-    "size_bytes": 21510670,
+    "versionCode": 182,
+    "versionName": "5.125.5",
+    "apk_url": "https://github.com/msoady2020-jpg/loragel-cards/releases/download/v5.125.5/cardsinfo_v5.125.5.apk",
+    "sha256": "9ffc707dcdf760dba983c80cdcdcfcf5425d96af3ba54f2a8cb5169bceff8dd3",
+    "size_bytes": 21514824,
     "released_at": "2026-12-08"
   },
-  "packages": []
+  "packages": [
+    { "key": "sal", "title": "سالي", "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sal_v2.zip",
+      "sha256": "6faefe0d9cfb1b320dd1fa7ce4c83a284296d2bcef3773ba4f9e82f8e252741d",
+      "size_bytes": 2566 }
+  ]
 }
