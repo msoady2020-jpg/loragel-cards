@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 7,
+  "content_version": 8,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 184,
@@ -42,6 +42,14 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hxh_v1.zip",
       "sha256": "0b321383a5c0c52972a38943d9aba08cbec595f44435d5562b73d3c5e0a308e5",
       "size_bytes": 874539
+    },
+    {
+      "key": "ds",
+      "title": "قاتل الشياطين",
+      "version": 8,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ds_v1.zip",
+      "sha256": "dc7c25bef15456b0f2bc95cb1c197b7d4ed5eec78ba1f6200c817178dd74eaba",
+      "size_bytes": 1109762
     }
   ]
 }
