@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 16,
+  "content_version": 19,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 184,
@@ -66,6 +66,30 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/drs_v2.zip",
       "sha256": "fe764c22d769891def97458a5da4cae17eca9add46f292b9f6ea33e7537bb988",
       "size_bytes": 731076
+    },
+    {
+      "key": "dragon",
+      "title": "تنانين",
+      "version": 17,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dragon_v1.zip",
+      "sha256": "4569c3652d26ba1ca7db5ffe63873c16577adeecbe1722bc5f2fe95d56433a80",
+      "size_bytes": 2964118
+    },
+    {
+      "key": "adv",
+      "title": "وقت المغامرة",
+      "version": 18,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/adv_v1.zip",
+      "sha256": "d58e2a536fedcb20d2eb990f693844ab77610a68fc72b05007f3157aa7cf967d",
+      "size_bytes": 565277
+    },
+    {
+      "key": "fma",
+      "title": "فولميتال ألكيميست",
+      "version": 19,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/fma_v1.zip",
+      "sha256": "8092096422b831cab9ec9d54d0c2bb90c383cdd0a34f5d57f581336c042058d0",
+      "size_bytes": 3434057
     }
   ]
 }
