@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "content_version": 69,
+  "content_version": 70,
   "content_updated_at": "2026-12-08",
   "app": {
-    "versionCode": 188,
-    "versionName": "5.125.11",
-    "apk_url": "https://github.com/msoady2020-jpg/loragel-cards/releases/download/v5.125.11/cardsinfo_v5.125.11.apk",
-    "sha256": "395449486e2c9bc6bc704849338f170ef23e89769bf77ad69fbd9da9cf226763",
+    "versionCode": 189,
+    "versionName": "5.125.12",
+    "apk_url": "https://github.com/msoady2020-jpg/loragel-cards/releases/download/v5.125.12/cardsinfo_v5.125.12.apk",
+    "sha256": "ff465bc046d30019469c2e109a55fdbf7aa6762ff206aaa5a86dba6cbc149e2d",
     "size_bytes": 21539664,
     "released_at": "2026-12-09"
   },
@@ -254,10 +254,10 @@
     {
       "key": "fb",
       "title": "نجوم كرة القدم",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/fb_v1.zip",
-      "sha256": "c9a9cff955dfd843a151b078a3bef22494246cde8f6bd42bc4bc6f913d6a85ee",
-      "size_bytes": 10018440
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/fb_v3.zip",
+      "sha256": "13606c794f7df9c52427a1a884e761bbfea54cafe0b53dda3739b258cd2663be",
+      "size_bytes": 9962389
     },
     {
       "key": "greek",
