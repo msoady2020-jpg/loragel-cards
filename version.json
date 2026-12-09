@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 95,
+  "content_version": 96,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 191,
@@ -118,10 +118,10 @@
     {
       "key": "lm",
       "title": "البؤساء",
-      "version": 25,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/lm_v4.zip",
-      "sha256": "75b014d128093d7aa75aab56dc9408dc639c6203c55491c37845c9cbc927532a",
-      "size_bytes": 560361
+      "version": 26,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/lm_v6.zip",
+      "sha256": "3c9ee0f593af90aa1a107c4b18690962ba4f0bce0148e4d0b0e22ef2af841da5",
+      "size_bytes": 906480
     },
     {
       "key": "kfp",
