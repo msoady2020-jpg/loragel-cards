@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 92,
+  "content_version": 93,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 191,
@@ -86,10 +86,10 @@
     {
       "key": "fma",
       "title": "فولميتال ألكيميست",
-      "version": 21,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/fma_v4.zip",
-      "sha256": "b58ced901d4bedbcc8ea4ec276968a5c5d6b6d0f179900baf5368cf9ad5ef87a",
-      "size_bytes": 937098
+      "version": 22,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/fma_v6.zip",
+      "sha256": "a9f254fa9968a8f763b4659e004f31c603dd47c9c7d8a2086b0ebfce42577634",
+      "size_bytes": 792404
     },
     {
       "key": "ang",
