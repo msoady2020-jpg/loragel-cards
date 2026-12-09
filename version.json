@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 64,
+  "content_version": 65,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 188,
@@ -294,10 +294,10 @@
     {
       "key": "mosque",
       "title": "المساجد والمعالم",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mosque_v1.zip",
-      "sha256": "82114b14288a3778abad16dbf8301f3035e731730b1d4111c61143f109a88b72",
-      "size_bytes": 5741691
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mo_v2.zip",
+      "sha256": "36d4667f46fa75fb9067e44afefc034c223d4ebbc02f5085a4d79285b36b1b44",
+      "size_bytes": 7059829
     },
     {
       "key": "pharaohs",
