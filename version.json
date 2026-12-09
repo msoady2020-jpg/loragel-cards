@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 82,
+  "content_version": 83,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 189,
@@ -262,18 +262,18 @@
     {
       "key": "greek",
       "title": "الميثولوجيا الإغريقية",
-      "version": 5,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/greek_v5.zip",
-      "sha256": "ac1502e6eb9de0c3fe8592bf3436201d3875746f555dad7e727b026d7c012968",
-      "size_bytes": 9165440
+      "version": 6,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/greek_v6.zip",
+      "sha256": "8865abf6f59f03f153687e9f24326ba02cef6205f8040e0bcc18fba0219df1bf",
+      "size_bytes": 9236310
     },
     {
       "key": "land",
       "title": "المعالم",
-      "version": 4,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/land_v4.zip",
-      "sha256": "0c46e7a3cd61dff2845ebc3d2285727e408283797e13d9106f2431b512d42fe6",
-      "size_bytes": 9085427
+      "version": 5,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/land_v6.zip",
+      "sha256": "6c6c14053801927cc133c0b7940f1fde0e002f0fe8f09e6222f8246890b7f31a",
+      "size_bytes": 9073725
     },
     {
       "key": "mqt",
@@ -286,10 +286,10 @@
     {
       "key": "roman",
       "title": "روما",
-      "version": 5,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ro_v5.zip",
-      "sha256": "6ec29c0a2919883f6e59884c09c89719093ac3b9c78eb0d8c7e585b40615f137",
-      "size_bytes": 4895925
+      "version": 6,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ro_v6.zip",
+      "sha256": "71d058e7e6fdbbd713518eb792cb77e1628059669a70af1ec463af90f3aa643f",
+      "size_bytes": 4882926
     },
     {
       "key": "mosque",
