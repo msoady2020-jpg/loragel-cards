@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 122,
+  "content_version": 123,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -182,10 +182,10 @@
     {
       "key": "dino",
       "title": "الديناصورات",
-      "version": 35,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dino_v7.zip",
-      "sha256": "ae6f0d0cc5d51f627ecb44d748accbf6807a9494a9291fe7900e3f02564153e7",
-      "size_bytes": 1953926
+      "version": 36,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dino_v8.zip",
+      "sha256": "b58c8c14e3ff0c0f7b14ca069661429a8159a40fc8d4d592a4710e954df92e5b",
+      "size_bytes": 7156673
     },
     {
       "key": "ani",
@@ -246,10 +246,10 @@
     {
       "key": "sah",
       "title": "الصحابة والتابعين",
-      "version": 58,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sah_v11.zip",
-      "sha256": "8f63fe41183ef74e5c742f9e1662a2381854b44777ffd300737e65a0946e3a98",
-      "size_bytes": 2220031
+      "version": 59,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sah_v12.zip",
+      "sha256": "cbe1b36fea8481360028dd29e282cfc8bf288652a56b4c5d3890e8684aec2b01",
+      "size_bytes": 3050333
     },
     {
       "key": "fb",
