@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 100,
+  "content_version": 101,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 191,
@@ -190,10 +190,10 @@
     {
       "key": "ani",
       "title": "الحيوانات",
-      "version": 34,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ani_v4.zip",
-      "sha256": "387c30cad2235f1926db39b548a7685c8c5714170f7ac746de869b01c55129b8",
-      "size_bytes": 632113
+      "version": 35,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ani_v6.zip",
+      "sha256": "31036b44cf42bd4e12b4d4a218bf424f8badcb2f679b9fd4ff67c06bc49bccdd",
+      "size_bytes": 2324846
     },
     {
       "key": "city",
