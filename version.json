@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 81,
+  "content_version": 82,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 189,
@@ -14,10 +14,10 @@
     {
       "key": "sal",
       "title": "سالي",
-      "version": 4,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sal_v4.zip",
-      "sha256": "c9f7b84a5d8abf977396e425694bed566c181c07d57b87f1ff598a86ef185bca",
-      "size_bytes": 996098
+      "version": 5,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sal_v5.zip",
+      "sha256": "1d345a6da7834b09e5e1ba01db4a5036892c5edd2992e47b14a53cbb591e5837",
+      "size_bytes": 988690
     },
     {
       "key": "nar",
