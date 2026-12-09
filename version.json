@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 68,
+  "content_version": 69,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 188,
@@ -262,10 +262,10 @@
     {
       "key": "greek",
       "title": "الميثولوجيا الإغريقية",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/greek_v2.zip",
-      "sha256": "1831139737a9a798e64cc4e26eada6db533821cfbb5a2ec8ba92f882e512d80b",
-      "size_bytes": 16705169
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/greek_v3.zip",
+      "sha256": "8fa9a9f26f5983ec4ab597394faee626af370d56235af4396b155a072f6b1e5e",
+      "size_bytes": 16864643
     },
     {
       "key": "land",
