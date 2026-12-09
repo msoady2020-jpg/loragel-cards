@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 65,
+  "content_version": 66,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 188,
@@ -278,10 +278,10 @@
     {
       "key": "mqt",
       "title": "المقاتلون التاريخيون والقادة",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mqt_v1.zip",
-      "sha256": "d797c61fce152319c1543e469ce16baae4d7e149ef7115db1fd5105a4831732f",
-      "size_bytes": 8800369
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mqt_v2.zip",
+      "sha256": "1ac832f2928f975e07a00143c1893b85423a29231b3f92a15e2d06c0d420b742",
+      "size_bytes": 8821536
     },
     {
       "key": "roman",
