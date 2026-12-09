@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 78,
+  "content_version": 80,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 189,
@@ -62,10 +62,10 @@
     {
       "key": "drs",
       "title": "د. ستون",
-      "version": 17,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/drs_v3.zip",
-      "sha256": "0aa617f45e1c305037aa216bad617f67a50a7c9bb2e2f071d9d067a403dbad84",
-      "size_bytes": 728853
+      "version": 18,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/drs_v4.zip",
+      "sha256": "d5caf5a1f5a4591a81d5c399b10a719b1b33d1253ca7de1954dfa9ba4afc6ca5",
+      "size_bytes": 614845
     },
     {
       "key": "dragon",
@@ -118,18 +118,18 @@
     {
       "key": "lm",
       "title": "البؤساء",
-      "version": 24,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/lm_v2.zip",
-      "sha256": "437f1bc3439150320ff6ee7a64e04c0ab396fbc0611e68807c37b0ca632c9f79",
-      "size_bytes": 3057511
+      "version": 25,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/lm_v4.zip",
+      "sha256": "75b014d128093d7aa75aab56dc9408dc639c6203c55491c37845c9cbc927532a",
+      "size_bytes": 560361
     },
     {
       "key": "kfp",
       "title": "كونغ فو باندا",
-      "version": 25,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/kfp_v2.zip",
-      "sha256": "15ae2a79830f0201276674cb5f7b9b9e8fb1e937bcb40e682fe661f06a03e5ab",
-      "size_bytes": 468341
+      "version": 26,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/kfp_v4.zip",
+      "sha256": "6a09760833633fa5a217ae35faab35eaa02ea05e6e33a825ed37658086a03b22",
+      "size_bytes": 374128
     },
     {
       "key": "dor",
@@ -174,10 +174,10 @@
     {
       "key": "lt",
       "title": "لوني تونز",
-      "version": 31,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/lt_v2.zip",
-      "sha256": "21d84de404f14accf00905c8549d1a13a1b55e09b62c8e37f91070bd5d50b90f",
-      "size_bytes": 248635
+      "version": 32,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/lt_v4.zip",
+      "sha256": "12b07a6f31e7e7fd8d65074ab33f808fe9727c8b931f3c7e0e8830ea39efe47a",
+      "size_bytes": 203799
     },
     {
       "key": "dino",
@@ -214,18 +214,18 @@
     {
       "key": "nab",
       "title": "النباتات",
-      "version": 48,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/nab_v2.zip",
-      "sha256": "136f2e5d6d9f0994e80961b46be2b876204e77582ce9a49c8f64019ccad4f3df",
-      "size_bytes": 1006151
+      "version": 49,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/nab_v3.zip",
+      "sha256": "da2905baa6dc9f1422f66f58b88dfe74e9c12ef3dd641ac4307a7d318a6cd451",
+      "size_bytes": 807857
     },
     {
       "key": "hsh",
       "title": "الحشرات",
-      "version": 49,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hsh_v2.zip",
-      "sha256": "2081c43af708be2ad812e75232973b5cc6ea8f4954afdb50f134dfa183674c84",
-      "size_bytes": 491354
+      "version": 50,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hsh_v3.zip",
+      "sha256": "ffa8a832e24c08b4a931b596b7cb675cb7458532ae1546c661017ca1a59363a8",
+      "size_bytes": 382146
     },
     {
       "key": "isl",
@@ -238,10 +238,10 @@
     {
       "key": "qad",
       "title": "القادة",
-      "version": 51,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/qad_v1.zip",
-      "sha256": "aef68525ed25afe8fbb1549feeb1472607c29926e8c13f46ef9f8bd81f86e4e6",
-      "size_bytes": 483268
+      "version": 52,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/qad_v2.zip",
+      "sha256": "55562e65550c3497256831bd41a3ea7a541974bd96b16655e397b2f7cd1530f7",
+      "size_bytes": 385934
     },
     {
       "key": "sah",
@@ -318,10 +318,10 @@
     {
       "key": "gam",
       "title": "شخصيات الألعاب",
-      "version": 3,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gam_v3.zip",
-      "sha256": "8bebf806f8fcac6c9fd68d093d0a4e353b48d81b93347481093ca4f3a2614eab",
-      "size_bytes": 782773
+      "version": 4,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gam_v4.zip",
+      "sha256": "bac08dbcd798d9a3d9c94d60fd5baefbe7e61b415a37185f8b4a45174784cdd4",
+      "size_bytes": 493133
     }
   ]
 }
