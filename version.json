@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 72,
+  "content_version": 73,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 189,
@@ -286,10 +286,10 @@
     {
       "key": "roman",
       "title": "روما",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ro_v2.zip",
-      "sha256": "e70151d83ab2de9ea564101dd557edcd546c69b3513659f03dbc303ff05d406d",
-      "size_bytes": 7592456
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ro_v3.zip",
+      "sha256": "c0debf00afa56225e5cdd01b92357676d3b5a0985940b29ad31548df973cc732",
+      "size_bytes": 7573195
     },
     {
       "key": "mosque",
