@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 107,
+  "content_version": 108,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 191,
@@ -166,10 +166,10 @@
     {
       "key": "sb",
       "title": "سبونج بوب",
-      "version": 31,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sb_v4.zip",
-      "sha256": "6d6e970ef4fadb1e477e9d9c1c8ae1cdb1246ce833a7517d50463b0e231271f5",
-      "size_bytes": 262985
+      "version": 32,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sb_v6.zip",
+      "sha256": "b5c73837a3c6f2987f2002bfcda6d7bb97692f7ae799af38ea25e211b5c238ac",
+      "size_bytes": 988633
     },
     {
       "key": "lt",
