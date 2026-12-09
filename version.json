@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 91,
+  "content_version": 92,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 191,
@@ -78,10 +78,10 @@
     {
       "key": "adv",
       "title": "وقت المغامرة",
-      "version": 20,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/adv_v4.zip",
-      "sha256": "b412d6c9eee5688cc77d6ad312fc81a664dade90b6e33d3bd893ce89bdcfcfd4",
-      "size_bytes": 468748
+      "version": 21,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/adv_v6.zip",
+      "sha256": "40b5219ca5df37abd8426e8cb898cce46139cbb7f205e99febf93dba607df8c3",
+      "size_bytes": 736076
     },
     {
       "key": "fma",
