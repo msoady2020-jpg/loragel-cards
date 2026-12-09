@@ -70,10 +70,10 @@
     {
       "key": "dragon",
       "title": "تنانين",
-      "version": 18,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dragon_v3.zip",
-      "sha256": "f9452782239a36a86f49acf6a4b6d1bbd2b2a6e7aee840a070064aef804d3fa9",
-      "size_bytes": 2962973
+      "version": 19,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dragon_v4.zip",
+      "sha256": "be055beee2df8f822a2105d2d4b7d7598e8e7c354ba6bef0b53e7950fe4185c4",
+      "size_bytes": 623151
     },
     {
       "key": "adv",
@@ -182,26 +182,26 @@
     {
       "key": "dino",
       "title": "الديناصورات",
-      "version": 32,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dino_v2.zip",
-      "sha256": "b65e8a76ef140449cd3d4bdb89be6321ad539400838e425d2faa4dd2dfd4b673",
-      "size_bytes": 680036
+      "version": 33,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dino_v4.zip",
+      "sha256": "eff7cff6207798097bed09770d52b6ab9f06899e97e423ca0cc898811e0dd27a",
+      "size_bytes": 543688
     },
     {
       "key": "ani",
       "title": "الحيوانات",
-      "version": 33,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ani_v2.zip",
-      "sha256": "24f50ba1335db4a3e25394a75bc89f87a171216bd500235e685eea0ae0de4488",
-      "size_bytes": 801464
+      "version": 34,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ani_v4.zip",
+      "sha256": "387c30cad2235f1926db39b548a7685c8c5714170f7ac746de869b01c55129b8",
+      "size_bytes": 632113
     },
     {
       "key": "city",
       "title": "مدن العالم",
-      "version": 34,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/city_v2.zip",
-      "sha256": "4c9587d0b4d5e7f160cad222983fbf7886ee0e5d8b212c4a5f111bf988679217",
-      "size_bytes": 729088
+      "version": 35,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/city_v4.zip",
+      "sha256": "17e2ed4d90d29841272acacebed42291c635a132a84ff841a1fff06a8f63754d",
+      "size_bytes": 581853
     },
     {
       "key": "sci",
@@ -246,10 +246,10 @@
     {
       "key": "sah",
       "title": "الصحابة والتابعين",
-      "version": 56,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sah_v9.zip",
-      "sha256": "1f7e36e6d489bb55daa19cff4682aea5549fc4d523e8db5e3428acf23968ca84",
-      "size_bytes": 2989877
+      "version": 57,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sah_v10.zip",
+      "sha256": "16fe876fcd2c8405c64a2ba85239057934ae3a74c762890083d355d4150de93f",
+      "size_bytes": 2220036
     },
     {
       "key": "fb",
@@ -302,10 +302,10 @@
     {
       "key": "pharaohs",
       "title": "الفراعنة",
-      "version": 4,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ph_v4.zip",
-      "sha256": "bec6a5c98afb5bdb0f3661e1ee24b668742272f5c3a95fe45a86af94b537dc51",
-      "size_bytes": 7077785
+      "version": 5,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/pharaohs_v5.zip",
+      "sha256": "0b159e255615b1763cbb2710348da8ca26e73518e7f161e2d0871d602f0ba94c",
+      "size_bytes": 4129299
     },
     {
       "key": "anb",
