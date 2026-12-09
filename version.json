@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 71,
+  "content_version": 72,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 189,
@@ -302,10 +302,10 @@
     {
       "key": "pharaohs",
       "title": "الفراعنة",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ph_v2.zip",
-      "sha256": "4153ded5e735733820ce005d85905627195b830dda08d09f3e8d6631ca3a1a1c",
-      "size_bytes": 7106105
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ph_v3.zip",
+      "sha256": "8db45c264e2b8c20f3722b9162e391131636e35a013e7cdffb7efb9e5c817bf0",
+      "size_bytes": 7077786
     },
     {
       "key": "anb",
