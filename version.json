@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 104,
+  "content_version": 105,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 191,
@@ -182,10 +182,10 @@
     {
       "key": "dino",
       "title": "الديناصورات",
-      "version": 33,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dino_v4.zip",
-      "sha256": "eff7cff6207798097bed09770d52b6ab9f06899e97e423ca0cc898811e0dd27a",
-      "size_bytes": 543688
+      "version": 34,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dino_v6.zip",
+      "sha256": "c9d3534f6cc1895aafb12ac11dba6d76660b8bd2dd2227edf081445d44a8c0af",
+      "size_bytes": 1953930
     },
     {
       "key": "ani",
