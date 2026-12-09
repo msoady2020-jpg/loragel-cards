@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 87,
+  "content_version": 88,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 191,
@@ -70,10 +70,10 @@
     {
       "key": "dragon",
       "title": "تنانين",
-      "version": 19,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dragon_v4.zip",
-      "sha256": "be055beee2df8f822a2105d2d4b7d7598e8e7c354ba6bef0b53e7950fe4185c4",
-      "size_bytes": 623151
+      "version": 20,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dragon_v6.zip",
+      "sha256": "0a8738a2a2a0b9d351c2bbc4e439df57fd7770eb0c55013e71afd85a085dd465",
+      "size_bytes": 879815
     },
     {
       "key": "adv",
