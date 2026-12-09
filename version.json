@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 105,
+  "content_version": 106,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 191,
@@ -222,10 +222,10 @@
     {
       "key": "hsh",
       "title": "الحشرات",
-      "version": 50,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hsh_v3.zip",
-      "sha256": "ffa8a832e24c08b4a931b596b7cb675cb7458532ae1546c661017ca1a59363a8",
-      "size_bytes": 382146
+      "version": 51,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hsh_v6.zip",
+      "sha256": "8c32ea90866daecbfe1e6b1d7d8131fc077aa777d90df034994a6f7b8a344317",
+      "size_bytes": 1570340
     },
     {
       "key": "isl",
