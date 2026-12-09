@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 102,
+  "content_version": 103,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 191,
@@ -174,10 +174,10 @@
     {
       "key": "lt",
       "title": "لوني تونز",
-      "version": 32,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/lt_v4.zip",
-      "sha256": "12b07a6f31e7e7fd8d65074ab33f808fe9727c8b931f3c7e0e8830ea39efe47a",
-      "size_bytes": 203799
+      "version": 33,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/lt_v6.zip",
+      "sha256": "0140043515206ec097509a2e3e864851f803a45c63cd916c9eb71869b3b74005",
+      "size_bytes": 775403
     },
     {
       "key": "dino",
