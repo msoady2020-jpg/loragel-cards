@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 88,
+  "content_version": 89,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 191,
@@ -54,10 +54,10 @@
     {
       "key": "aot",
       "title": "هجوم العملاق",
-      "version": 17,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/aot_v4.zip",
-      "sha256": "abf63b60b6fd584f6edb5e47302e0e8d9a3ae3301fb52b82670a62a5334eb5c5",
-      "size_bytes": 3252625
+      "version": 18,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/aot_v6.zip",
+      "sha256": "051c2962a8d85068e02812922a08ebf153e79501a6df255f0fa01eca01a787b2",
+      "size_bytes": 4005676
     },
     {
       "key": "drs",
