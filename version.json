@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 77,
+  "content_version": 78,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 189,
@@ -30,10 +30,10 @@
     {
       "key": "bc",
       "title": "بلاك كلوفر",
-      "version": 13,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bc_v3.zip",
-      "sha256": "0ed8fbd07337acf5e64b5b3fa208929c749a489544604fcbcf20d01524fa0d09",
-      "size_bytes": 1580799
+      "version": 14,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bc_v5.zip",
+      "sha256": "62a3d33bad2beefc01100f1904453f309ca01e32f2bc44140db7578d56ccba19",
+      "size_bytes": 3452975
     },
     {
       "key": "hxh",
@@ -102,10 +102,10 @@
     {
       "key": "gum",
       "title": "عالم غامبول",
-      "version": 22,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gum_v2.zip",
-      "sha256": "98f8b8e7287c3840c21667e27606a82878c1325b550f9864166c4443e8bd1c6e",
-      "size_bytes": 515924
+      "version": 23,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gum_v5.zip",
+      "sha256": "1e4bcabaa510dc505dcadc26ceb9fed4b741ac2f46572e54a508816d16de89d5",
+      "size_bytes": 580387
     },
     {
       "key": "skm",
@@ -158,10 +158,10 @@
     {
       "key": "tsu",
       "title": "كابتن ماجد",
-      "version": 46,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/tsu_v5.zip",
-      "sha256": "b662d08319599a760d281b3edd7b9fc40d2a3454782f335cdc21815772e5578c",
-      "size_bytes": 396057
+      "version": 47,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/tsu_v47.zip",
+      "sha256": "09666f43a8713634aa8909b7878a830173766c0baa5b8ec36e1e25947ffc6d49",
+      "size_bytes": 233707
     },
     {
       "key": "sb",
@@ -230,10 +230,10 @@
     {
       "key": "isl",
       "title": "الشخصيات التاريخية الإسلامية",
-      "version": 50,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/isl_v2.zip",
-      "sha256": "35cda9c40237006b258164608359f1c91da878d295b0030415c8e3991b118fe8",
-      "size_bytes": 893805
+      "version": 51,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/isl_v4.zip",
+      "sha256": "475931f22f7ea855205b433f48c90a54b36095381033d91417afc97772bba036",
+      "size_bytes": 747512
     },
     {
       "key": "qad",
@@ -262,18 +262,18 @@
     {
       "key": "greek",
       "title": "الميثولوجيا الإغريقية",
-      "version": 4,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/greek_v4.zip",
-      "sha256": "e470860c0645de06a2bfcb89f0ab107175ad7c45146f4fa096b72b10ce4c7e1c",
-      "size_bytes": 16864642
+      "version": 5,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/greek_v5.zip",
+      "sha256": "ac1502e6eb9de0c3fe8592bf3436201d3875746f555dad7e727b026d7c012968",
+      "size_bytes": 9165440
     },
     {
       "key": "land",
       "title": "المعالم",
-      "version": 3,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/land_v3.zip",
-      "sha256": "f414be839b52c6b1b96f95243c14890e8eb574058ef8b9acbc7d3c553cc4dd8e",
-      "size_bytes": 20527904
+      "version": 4,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/land_v4.zip",
+      "sha256": "0c46e7a3cd61dff2845ebc3d2285727e408283797e13d9106f2431b512d42fe6",
+      "size_bytes": 9085427
     },
     {
       "key": "mqt",
@@ -286,10 +286,10 @@
     {
       "key": "roman",
       "title": "روما",
-      "version": 4,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ro_v4.zip",
-      "sha256": "26ebf36628a8c42ceacedcbcbd34929db6cce49fd9bb6f1fa2e85af167347bc0",
-      "size_bytes": 7573194
+      "version": 5,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ro_v5.zip",
+      "sha256": "6ec29c0a2919883f6e59884c09c89719093ac3b9c78eb0d8c7e585b40615f137",
+      "size_bytes": 4895925
     },
     {
       "key": "mosque",
