@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 66,
+  "content_version": 67,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 188,
@@ -270,10 +270,10 @@
     {
       "key": "land",
       "title": "المعالم",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/land_v1.zip",
-      "sha256": "c7dde0e4271b993b93d8dbc4cf3d16f746fce177eb787f65f6d271893e86dfb5",
-      "size_bytes": 20465344
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/land_v2.zip",
+      "sha256": "627e36e099b4f8f62e259542d5978a35aa3f3ed44053df5b1425e6e7ece16ec5",
+      "size_bytes": 20527905
     },
     {
       "key": "mqt",
