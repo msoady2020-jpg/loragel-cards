@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 106,
+  "content_version": 107,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 191,
@@ -214,10 +214,10 @@
     {
       "key": "nab",
       "title": "النباتات",
-      "version": 49,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/nab_v3.zip",
-      "sha256": "da2905baa6dc9f1422f66f58b88dfe74e9c12ef3dd641ac4307a7d318a6cd451",
-      "size_bytes": 807857
+      "version": 50,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/nab_v6.zip",
+      "sha256": "bd4a1818c12019acd9a2812fdd48cfdd58ccfb5f76305fa6daf565a2e0f2669b",
+      "size_bytes": 2261778
     },
     {
       "key": "hsh",
