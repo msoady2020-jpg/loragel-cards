@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 75,
+  "content_version": 76,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 189,
@@ -22,10 +22,10 @@
     {
       "key": "nar",
       "title": "ناروتو",
-      "version": 46,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/nar_v10.zip",
-      "sha256": "3b2a35468a0c3b9677fb0a4b215beb61fb4bbc797edd74ce47a853366c24bf22",
-      "size_bytes": 1966278
+      "version": 47,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/nar_v11.zip",
+      "sha256": "a62380ef50f23a64de44b6ca4b24e84728466b69c8a3fb4afabe64704d9d1d13",
+      "size_bytes": 1640761
     },
     {
       "key": "bc",
@@ -38,26 +38,26 @@
     {
       "key": "hxh",
       "title": "القناص",
-      "version": 14,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hxh_v3.zip",
-      "sha256": "da65e5d1360b2097e43ab130a34637f4dcc3176289d6871aff366f3cab2306a8",
-      "size_bytes": 872263
+      "version": 15,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hxh_v4.zip",
+      "sha256": "80b67e351759706e027543c8cc011d3facf12e6366fe06b120e226c610050714",
+      "size_bytes": 788353
     },
     {
       "key": "ds",
       "title": "قاتل الشياطين",
-      "version": 15,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ds_v3.zip",
-      "sha256": "1157ff012c23c021eb0ad768c94107942c3c5a0ae3547aa84045bca141e0ad32",
-      "size_bytes": 1106756
+      "version": 16,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ds_v4.zip",
+      "sha256": "ea4e894c620d2d0d29b150e446316857db6290ba73a2c1dadbc5164553e209aa",
+      "size_bytes": 1469688
     },
     {
       "key": "aot",
       "title": "هجوم العملاق",
-      "version": 16,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/aot_v3.zip",
-      "sha256": "8536ec62bfda02a7f041e67280012ab35637e581717fafd3a33cbbc7bfdbe5c4",
-      "size_bytes": 865646
+      "version": 17,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/aot_v4.zip",
+      "sha256": "abf63b60b6fd584f6edb5e47302e0e8d9a3ae3301fb52b82670a62a5334eb5c5",
+      "size_bytes": 3252625
     },
     {
       "key": "drs",
@@ -86,18 +86,18 @@
     {
       "key": "fma",
       "title": "فولميتال ألكيميست",
-      "version": 20,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/fma_v3.zip",
-      "sha256": "8cf294150a10ded5063233dfdff73b4f592d25f6848038981ec669c6f1c37428",
-      "size_bytes": 3430342
+      "version": 21,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/fma_v4.zip",
+      "sha256": "b58ced901d4bedbcc8ea4ec276968a5c5d6b6d0f179900baf5368cf9ad5ef87a",
+      "size_bytes": 937098
     },
     {
       "key": "ang",
       "title": "يحيا أنجيلو",
-      "version": 21,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ang_v2.zip",
-      "sha256": "37460f9edbbc4c81fce4e4091f762a052c69f1a0df360c10f3aad2e7a26c149e",
-      "size_bytes": 446964
+      "version": 22,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ang_v4.zip",
+      "sha256": "9a9cfed5d9c2100debfaf1cb7b4038fbb85564e343824da3136a01434b4e8dd2",
+      "size_bytes": 490392
     },
     {
       "key": "gum",
@@ -142,10 +142,10 @@
     {
       "key": "vs",
       "title": "ملحمة فينلاند",
-      "version": 27,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/vs_v2.zip",
-      "sha256": "1d3607590ae7de7307dbffd2959ca252269886ea8f57878966622cb4bfa97c4a",
-      "size_bytes": 334662
+      "version": 28,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/vs_v4.zip",
+      "sha256": "9386c943949dbfd55dca47d4671036be35b22d77abbbb3bfb948fbd20d0e8e1b",
+      "size_bytes": 1413751
     },
     {
       "key": "rem",
