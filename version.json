@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 74,
+  "content_version": 75,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 189,
@@ -246,82 +246,82 @@
     {
       "key": "sah",
       "title": "الصحابة والتابعين",
-      "version": 55,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sah_v8.zip",
-      "sha256": "9f525fcd1d8c8aa74b9f69ef7767706506597a59b4709e1f98f928e4e36de95e",
-      "size_bytes": 2989878
+      "version": 56,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sah_v9.zip",
+      "sha256": "1f7e36e6d489bb55daa19cff4682aea5549fc4d523e8db5e3428acf23968ca84",
+      "size_bytes": 2989877
     },
     {
       "key": "fb",
       "title": "نجوم كرة القدم",
-      "version": 3,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/fb_v3.zip",
-      "sha256": "13606c794f7df9c52427a1a884e761bbfea54cafe0b53dda3739b258cd2663be",
-      "size_bytes": 9962389
+      "version": 4,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/fb_v4.zip",
+      "sha256": "b6ebcb8bc2c07a590ddffac417ea8599c54dbe3612c7ebd701c2a1c6782d2528",
+      "size_bytes": 9962388
     },
     {
       "key": "greek",
       "title": "الميثولوجيا الإغريقية",
-      "version": 3,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/greek_v3.zip",
-      "sha256": "8fa9a9f26f5983ec4ab597394faee626af370d56235af4396b155a072f6b1e5e",
-      "size_bytes": 16864643
+      "version": 4,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/greek_v4.zip",
+      "sha256": "e470860c0645de06a2bfcb89f0ab107175ad7c45146f4fa096b72b10ce4c7e1c",
+      "size_bytes": 16864642
     },
     {
       "key": "land",
       "title": "المعالم",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/land_v2.zip",
-      "sha256": "627e36e099b4f8f62e259542d5978a35aa3f3ed44053df5b1425e6e7ece16ec5",
-      "size_bytes": 20527905
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/land_v3.zip",
+      "sha256": "f414be839b52c6b1b96f95243c14890e8eb574058ef8b9acbc7d3c553cc4dd8e",
+      "size_bytes": 20527904
     },
     {
       "key": "mqt",
       "title": "المقاتلون التاريخيون والقادة",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mqt_v2.zip",
-      "sha256": "1ac832f2928f975e07a00143c1893b85423a29231b3f92a15e2d06c0d420b742",
-      "size_bytes": 8821536
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mqt_v3.zip",
+      "sha256": "7a0bcbe7e47175e9efa5b9acc715d52a04eb786c7efc9d1ac76d6e68a8f2caf7",
+      "size_bytes": 8821535
     },
     {
       "key": "roman",
       "title": "روما",
-      "version": 3,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ro_v3.zip",
-      "sha256": "c0debf00afa56225e5cdd01b92357676d3b5a0985940b29ad31548df973cc732",
-      "size_bytes": 7573195
+      "version": 4,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ro_v4.zip",
+      "sha256": "26ebf36628a8c42ceacedcbcbd34929db6cce49fd9bb6f1fa2e85af167347bc0",
+      "size_bytes": 7573194
     },
     {
       "key": "mosque",
       "title": "المساجد والمعالم",
-      "version": 3,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mo_v3.zip",
-      "sha256": "1fe6e2ab5afc4c616c4c7a2a7bcf372449b060badcec0f6847cf273c388e3aef",
-      "size_bytes": 7034620
+      "version": 4,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mo_v4.zip",
+      "sha256": "15178997431d757c403dc48c65499380f8c1a48e63d8c5c0599f0a913481fe5c",
+      "size_bytes": 7034619
     },
     {
       "key": "pharaohs",
       "title": "الفراعنة",
-      "version": 3,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ph_v3.zip",
-      "sha256": "8db45c264e2b8c20f3722b9162e391131636e35a013e7cdffb7efb9e5c817bf0",
-      "size_bytes": 7077786
+      "version": 4,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ph_v4.zip",
+      "sha256": "bec6a5c98afb5bdb0f3661e1ee24b668742272f5c3a95fe45a86af94b537dc51",
+      "size_bytes": 7077785
     },
     {
       "key": "anb",
       "title": "الرسل والأنبياء",
-      "version": 8,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/anb_v8.zip",
-      "sha256": "30f155b7d3b65dad5c4d29f95708390934bbf4da282384dcafbc93fcfeb40ef7",
-      "size_bytes": 578079
+      "version": 9,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/anb_v9.zip",
+      "sha256": "05e3437d8f6591b419056cf262301d473e8da64394dd920435c9c7ada4a830ab",
+      "size_bytes": 578078
     },
     {
       "key": "gam",
       "title": "شخصيات الألعاب",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gam_v2.zip",
-      "sha256": "edfcb755cf676051699a2e9fbd0770f084cbcf7fb456ddf491b299d9ec73788d",
-      "size_bytes": 782774
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gam_v3.zip",
+      "sha256": "8bebf806f8fcac6c9fd68d093d0a4e353b48d81b93347481093ca4f3a2614eab",
+      "size_bytes": 782773
     }
   ]
 }
