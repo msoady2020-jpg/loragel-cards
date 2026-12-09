@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 97,
+  "content_version": 98,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 191,
@@ -110,10 +110,10 @@
     {
       "key": "skm",
       "title": "ساكاموتو دايز",
-      "version": 24,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/skm_v4.zip",
-      "sha256": "27d7ebc1549198907ce71b45fe21d236897abc10c89105b7f0fdb887806c2235",
-      "size_bytes": 280459
+      "version": 25,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/skm_v6.zip",
+      "sha256": "89759b62fcf2eabf10dbc7e1797843deaf92dd42fcc0bd9031b043fcaa0096f0",
+      "size_bytes": 1180491
     },
     {
       "key": "lm",
