@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 101,
+  "content_version": 102,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 191,
@@ -198,10 +198,10 @@
     {
       "key": "city",
       "title": "مدن العالم",
-      "version": 35,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/city_v4.zip",
-      "sha256": "17e2ed4d90d29841272acacebed42291c635a132a84ff841a1fff06a8f63754d",
-      "size_bytes": 581853
+      "version": 36,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/city_v6.zip",
+      "sha256": "61c2db667f07d926d9856239fd813b3c191a580d638f27d08d8a72355f55f1d8",
+      "size_bytes": 2303505
     },
     {
       "key": "sci",
