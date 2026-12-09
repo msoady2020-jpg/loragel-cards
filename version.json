@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 76,
+  "content_version": 77,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 189,
@@ -254,10 +254,10 @@
     {
       "key": "fb",
       "title": "نجوم كرة القدم",
-      "version": 4,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/fb_v4.zip",
-      "sha256": "b6ebcb8bc2c07a590ddffac417ea8599c54dbe3612c7ebd701c2a1c6782d2528",
-      "size_bytes": 9962388
+      "version": 5,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/fb_v5.zip",
+      "sha256": "2f0552b16bdf03fb67e693167f785f645098382c5193587b2522263c325b21b8",
+      "size_bytes": 7183311
     },
     {
       "key": "greek",
@@ -294,10 +294,10 @@
     {
       "key": "mosque",
       "title": "المساجد والمعالم",
-      "version": 4,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mo_v4.zip",
-      "sha256": "15178997431d757c403dc48c65499380f8c1a48e63d8c5c0599f0a913481fe5c",
-      "size_bytes": 7034619
+      "version": 5,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mo_v5.zip",
+      "sha256": "c969f4276d6a7f2a4c99a0563fcb824f116b114f77e4990ca0096db396cd5524",
+      "size_bytes": 3875857
     },
     {
       "key": "pharaohs",
