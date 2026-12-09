@@ -3,10 +3,10 @@
   "content_version": 83,
   "content_updated_at": "2026-12-08",
   "app": {
-    "versionCode": 189,
-    "versionName": "5.125.12",
-    "apk_url": "https://github.com/msoady2020-jpg/loragel-cards/releases/download/v5.125.12/cardsinfo_v5.125.12.apk",
-    "sha256": "ff465bc046d30019469c2e109a55fdbf7aa6762ff206aaa5a86dba6cbc149e2d",
+    "versionCode": 190,
+    "versionName": "5.125.13",
+    "apk_url": "https://github.com/msoady2020-jpg/loragel-cards/releases/download/v5.125.13/cardsinfo_v5.125.13.apk",
+    "sha256": "5ec1eb380b6efb502407d596d6ebc0cba940aac80db396b254e9ee019b2d3cf7",
     "size_bytes": 21539664,
     "released_at": "2026-12-09"
   },
@@ -294,10 +294,10 @@
     {
       "key": "mosque",
       "title": "المساجد والمعالم",
-      "version": 5,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mo_v5.zip",
-      "sha256": "c969f4276d6a7f2a4c99a0563fcb824f116b114f77e4990ca0096db396cd5524",
-      "size_bytes": 3875857
+      "version": 6,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mo_v6.zip",
+      "sha256": "508eca7fa19e4faae9537f39af4fb660a5af958b1b65e8d771db64d7ee01acde",
+      "size_bytes": 3500262
     },
     {
       "key": "pharaohs",
