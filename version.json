@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 94,
+  "content_version": 95,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 191,
@@ -102,10 +102,10 @@
     {
       "key": "gum",
       "title": "عالم غامبول",
-      "version": 23,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gum_v5.zip",
-      "sha256": "1e4bcabaa510dc505dcadc26ceb9fed4b741ac2f46572e54a508816d16de89d5",
-      "size_bytes": 580387
+      "version": 24,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gum_v6.zip",
+      "sha256": "81cd12890a2fd2d24f9d3c27f8b2ba222f2b86a37ae31ca88511de497773bb93",
+      "size_bytes": 912467
     },
     {
       "key": "skm",
