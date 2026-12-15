@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 124,
+  "content_version": 125,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -22,10 +22,10 @@
     {
       "key": "nar",
       "title": "ناروتو",
-      "version": 48,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/nar_v12.zip",
-      "sha256": "2485bbc3d29d93b3f24954da7af968dfe942c833ec9e3f79cee4af57b3483b63",
-      "size_bytes": 1640756
+      "version": 49,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/nar_v49.zip",
+      "sha256": "c2aa6c39298ea91fc64b413cfca3be853101f9aeb97456194698d0130ca3f071",
+      "size_bytes": 1646637
     },
     {
       "key": "bc",
