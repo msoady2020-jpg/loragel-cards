@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 126,
+  "content_version": 127,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -38,10 +38,10 @@
     {
       "key": "hxh",
       "title": "القناص",
-      "version": 17,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hxh_v7.zip",
-      "sha256": "6b44de36eb0dc7b1047d7ae3d683db54fc20b09e90d7d79f5dc8cdedc0dfe8d0",
-      "size_bytes": 833983
+      "version": 18,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hxh_v18.zip",
+      "sha256": "3300ba0bd1e7790fd82bda195282695fb8fa64a17b451e96c166398a5ea47f6e",
+      "size_bytes": 837766
     },
     {
       "key": "ds",
