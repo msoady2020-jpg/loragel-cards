@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 125,
+  "content_version": 126,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -30,10 +30,10 @@
     {
       "key": "bc",
       "title": "بلاك كلوفر",
-      "version": 15,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bc_v6.zip",
-      "sha256": "50046ba87d7edfbaeaf0a4586be68b39869e342ab4c5768aaaf3b75b4f02335a",
-      "size_bytes": 3452970
+      "version": 16,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bc_v16.zip",
+      "sha256": "cada17bb4babbdd0697399b7a825faca61b87851103008e9089f0a9260b33b6f",
+      "size_bytes": 3457864
     },
     {
       "key": "hxh",
