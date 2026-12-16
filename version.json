@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 154,
+  "content_version": 155,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -142,10 +142,10 @@
     {
       "key": "vs",
       "title": "ملحمة فينلاند",
-      "version": 7,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/vs_v7.zip",
-      "sha256": "073f51c1861a84476a12ee3dd5333d500a3f7730e63f4db8014cf00b3841838e",
-      "size_bytes": 3741261
+      "version": 8,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/vs_v8.zip",
+      "sha256": "aa798b166ba121725e3644589e05bf78438387f787bcc01c192fa144161b5b28",
+      "size_bytes": 6294974
     },
     {
       "key": "rem",
