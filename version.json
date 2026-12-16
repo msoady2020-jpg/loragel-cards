@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 188,
+  "content_version": 189,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 196,
@@ -118,10 +118,10 @@
     {
       "key": "lm",
       "title": "البؤساء",
-      "version": 28,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/lm_v28.zip",
-      "sha256": "c4d4945890df8eeffe282c1f4e23394ecabd48e56d013eeddcb82b8c2d521c5f",
-      "size_bytes": 907113
+      "version": 29,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/lm_v29.zip",
+      "sha256": "ae2907672e92d8b570b38260fb57cba936cf3d5a0d264692c11978616f5fbda6",
+      "size_bytes": 1124661
     },
     {
       "key": "kfp",
@@ -382,10 +382,10 @@
     {
       "key": "mha",
       "title": "ماي هيرو أكاديميا",
-      "version": 3,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mha_v3.zip",
-      "sha256": "f2e6f76849784f5385e803b7bffe4d25b6b2edc08e47b4d5ec75f6f35eb2cdae",
-      "size_bytes": 3065355
+      "version": 4,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mha_v4.zip",
+      "sha256": "a719ac4aa0dece058a73a20c8d777242838e709fe3f12deaa9d512362bd98f61",
+      "size_bytes": 2919002
     },
     {
       "key": "cars",
