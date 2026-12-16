@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 156,
+  "content_version": 157,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -14,10 +14,10 @@
     {
       "key": "sal",
       "title": "سالي",
-      "version": 8,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sal_v8.zip",
-      "sha256": "1e887a332f6de395fe78883abfe61961b4c22148a13a704005f4bef9108b7df3",
-      "size_bytes": 1028070
+      "version": 9,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sal_v9.zip",
+      "sha256": "f071316e195485edcfcb6307274c06a5d9be6f0935fa507ea62f81e963536bf2",
+      "size_bytes": 1028898
     },
     {
       "key": "nar",
@@ -78,10 +78,10 @@
     {
       "key": "adv",
       "title": "وقت المغامرة",
-      "version": 22,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/adv_v7.zip",
-      "sha256": "d06ac9a1354028c8e536e5da7e8a8999d401adf95cffb50cb41cfdc341449fd4",
-      "size_bytes": 736071
+      "version": 23,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/adv_v23.zip",
+      "sha256": "c2e26b7011b0de6e691f7c609887656d73350b28b5079923b11e5542c6b7ed9b",
+      "size_bytes": 736151
     },
     {
       "key": "fma",
@@ -118,10 +118,10 @@
     {
       "key": "lm",
       "title": "البؤساء",
-      "version": 27,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/lm_v7.zip",
-      "sha256": "ec97c10f65bae0a071c162c8412a3e9b383b44f8fd73c72687d8fdc6a3994eca",
-      "size_bytes": 906477
+      "version": 28,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/lm_v28.zip",
+      "sha256": "c4d4945890df8eeffe282c1f4e23394ecabd48e56d013eeddcb82b8c2d521c5f",
+      "size_bytes": 907113
     },
     {
       "key": "kfp",
@@ -262,10 +262,10 @@
     {
       "key": "greek",
       "title": "الميثولوجيا الإغريقية",
-      "version": 7,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/greek_v7.zip",
-      "sha256": "9e4cad95d3f50f472675f7bdf9965a24f88d2d18132057d914acfcc9a7ca2ff9",
-      "size_bytes": 9236306
+      "version": 8,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/greek_v8.zip",
+      "sha256": "37aff511926d083a754d545160e14a6ee06036aaeeb09dc710eec61f7be4e6fd",
+      "size_bytes": 9236404
     },
     {
       "key": "land",
