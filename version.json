@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 164,
+  "content_version": 165,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -370,6 +370,14 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/jk_v1.zip",
       "sha256": "09806a2ba132d7415997be8285c76474a8069b40ec6a6d4fce4ca709694cec2a",
       "size_bytes": 2151536
+    },
+    {
+      "key": "opm",
+      "title": "ون بنش مان",
+      "version": 1,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/opm_v1.zip",
+      "sha256": "0815a89686742a19c7a0872ac541228a9d24c32612f7ebfc03b980b6ea3ee49f",
+      "size_bytes": 2478402
     }
   ]
 }
