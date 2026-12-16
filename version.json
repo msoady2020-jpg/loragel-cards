@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 195,
+  "content_version": 196,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 196,
@@ -62,10 +62,10 @@
     {
       "key": "drs",
       "title": "د. ستون",
-      "version": 20,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/drs_v7.zip",
-      "sha256": "03369cf735d6456c045e1132fa765f1377eb2213857bce237e63502a3f4a9882",
-      "size_bytes": 966313
+      "version": 21,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/drs_v21.zip",
+      "sha256": "19bdbd1af5da2371b9f66117bb44b7b87a0c7dfb7c0f2f14fdb6756fa052dfd0",
+      "size_bytes": 1659400
     },
     {
       "key": "dragon",
