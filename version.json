@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 189,
+  "content_version": 190,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 196,
@@ -342,10 +342,10 @@
     {
       "key": "pk",
       "title": "بوكيمون",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/pk_v2.zip",
-      "sha256": "60de9a2cada37d8d51ebed58b39962e4010b9149393ae761b209bebcd3d49da1",
-      "size_bytes": 1215432
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/pk_v3.zip",
+      "sha256": "2186f3b68dda8e6107019e1054bcd1621bf5a52ad425575a197a338bc53d1a90",
+      "size_bytes": 1401005
     },
     {
       "key": "bl",
