@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 172,
+  "content_version": 173,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -402,6 +402,14 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/space_v4.zip",
       "sha256": "22f0e2b0b55336c6b98c30d41267b979e2783c284543c6970a29e939917d697a",
       "size_bytes": 2438468
+    },
+    {
+      "key": "flags",
+      "title": "الأعلام",
+      "version": 1,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/flags_v1.zip",
+      "sha256": "252ac9b9e85562c53cd1086ae2950c30b178d358ee0d4c765bc8ebbe421967d0",
+      "size_bytes": 793717
     }
   ]
 }
