@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 137,
+  "content_version": 138,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -230,10 +230,10 @@
     {
       "key": "isl",
       "title": "الشخصيات التاريخية الإسلامية",
-      "version": 53,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/isl_v7.zip",
-      "sha256": "066f816a7a6e690362fbe33bfcd061465cde80d2a2d1fe789191edf8899ff3f0",
-      "size_bytes": 1956859
+      "version": 54,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/isl_v54.zip",
+      "sha256": "e1edcea24091097b349825dcd8fe3fd742726d964feb633ac948c67d537777e5",
+      "size_bytes": 2514632
     },
     {
       "key": "qad",
