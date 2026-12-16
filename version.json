@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 162,
+  "content_version": 163,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -350,10 +350,10 @@
     {
       "key": "bl",
       "title": "بليتش",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bl_v1.zip",
-      "sha256": "5c7f33f2d4da682704aa756e655de5c6ca96a82a34c4c827f7377bb6f8b5dc6e",
-      "size_bytes": 1843601
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bl_v2.zip",
+      "sha256": "3e437296a956041235a5b26ff0c45fa7fd3af4a867d58ae1e21e1c32e32c62be",
+      "size_bytes": 3084013
     },
     {
       "key": "dn",
