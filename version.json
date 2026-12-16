@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 173,
+  "content_version": 174,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -406,10 +406,10 @@
     {
       "key": "flags",
       "title": "الأعلام",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/flags_v1.zip",
-      "sha256": "252ac9b9e85562c53cd1086ae2950c30b178d358ee0d4c765bc8ebbe421967d0",
-      "size_bytes": 793717
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/flags_v2.zip",
+      "sha256": "72dfaeba75b98d6b77c19cb3802ec45265846356cd8fdb3dc92311df1d7a6c2a",
+      "size_bytes": 410198
     }
   ]
 }
