@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 174,
+  "content_version": 175,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -406,10 +406,18 @@
     {
       "key": "flags",
       "title": "الأعلام",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/flags_v2.zip",
-      "sha256": "72dfaeba75b98d6b77c19cb3802ec45265846356cd8fdb3dc92311df1d7a6c2a",
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/flags_v3.zip",
+      "sha256": "6f04ee110bdc486693ba705ef369db038aa641e500c0072ba690c2fe7e928323",
       "size_bytes": 410198
+    },
+    {
+      "key": "food",
+      "title": "الأكل",
+      "version": 1,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/food_v1.zip",
+      "sha256": "266ec212bb0ab24a670e3405040293ec0250c664e971dd353cf9ba68ebc8dff7",
+      "size_bytes": 3361358
     }
   ]
 }
