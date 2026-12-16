@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 194,
+  "content_version": 195,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 196,
@@ -126,10 +126,10 @@
     {
       "key": "kfp",
       "title": "كونغ فو باندا",
-      "version": 28,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/kfp_v7.zip",
-      "sha256": "0d4ddabcb00a905f18f56f570e6d9689461c55f288ec1655aaf9fc154f11c88b",
-      "size_bytes": 913229
+      "version": 29,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/kfp_v29.zip",
+      "sha256": "c7f32c7c9c523902f20885f79b2458127b7b602343bf60c2b1f50665cb37d13a",
+      "size_bytes": 1716318
     },
     {
       "key": "dor",
