@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 140,
+  "content_version": 141,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -238,10 +238,10 @@
     {
       "key": "qad",
       "title": "القادة والزعماء",
-      "version": 55,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/qad_v55.zip",
-      "sha256": "411a2daa80ff35c1458dc80fe392a5f84747f60b449fc2bf8193a0db77dab4eb",
-      "size_bytes": 1616954
+      "version": 56,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/qad_v56.zip",
+      "sha256": "5beb3bf2f5cfa829f9def7638de80dc5bd6c4980a2556ab9d0dc4af917d12f25",
+      "size_bytes": 1622358
     },
     {
       "key": "sah",
