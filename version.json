@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 131,
+  "content_version": 132,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -246,10 +246,10 @@
     {
       "key": "sah",
       "title": "الصحابة والتابعين",
-      "version": 61,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sah_v61.zip",
-      "sha256": "fa0d422a203d5059e18b032d52a604ffe034cebd95bf0e490966a64f22fa1911",
-      "size_bytes": 3063312
+      "version": 62,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sah_v62.zip",
+      "sha256": "81eb195eaf1cd145d51b6a5d9798d1b77c968f4eb0a490564004e6e5c3fda9ae",
+      "size_bytes": 3069583
     },
     {
       "key": "fb",
