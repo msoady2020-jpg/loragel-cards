@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 147,
+  "content_version": 148,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -309,11 +309,11 @@
     },
     {
       "key": "anb",
-      "title": "الرسل والأنبياء",
-      "version": 11,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/anb_v18.zip",
-      "sha256": "2ab47e022a2270a4529f546e0e3c7fbacbcb56437b7ee391d7187e45fe89cd24",
-      "size_bytes": 1746212
+      "title": "الأنبياء والرسل",
+      "version": 19,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/anb_v19.zip",
+      "sha256": "0c8c4d9f2fd8f18b5d385fa9c1eca4f7a2b7a8fb73a0f3c66be9738aa542c1d8",
+      "size_bytes": 1749733
     },
     {
       "key": "gam",
