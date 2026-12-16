@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 178,
+  "content_version": 179,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 196,
@@ -442,6 +442,14 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bird_v1.zip",
       "sha256": "410861b0097ed3a0b2a24560a0a6c7a1f6d27605038c98d74c5f84000b591164",
       "size_bytes": 2820382
+    },
+    {
+      "key": "gem",
+      "title": "الأحجار الكريمة",
+      "version": 1,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gem_v1.zip",
+      "sha256": "0f3b302c49e93a9791c7e523d7fa1e100a9247ab7e6b3cec5d4ba7372ee87930",
+      "size_bytes": 2824129
     }
   ]
 }
