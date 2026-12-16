@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 185,
+  "content_version": 186,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 196,
@@ -22,10 +22,10 @@
     {
       "key": "nar",
       "title": "ناروتو",
-      "version": 50,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/nar_v50.zip",
-      "sha256": "ab4b970087a2b3230b9387b6d89d036c5624db874690305fbda2bc3aa6b56bfb",
-      "size_bytes": 1594383
+      "version": 51,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/nar_v51.zip",
+      "sha256": "e1b0b92add2ca1fb4062e7cb43dd14a09a833e4e7648284dff7ed6e0a07eba55",
+      "size_bytes": 1892299
     },
     {
       "key": "bc",
@@ -38,10 +38,10 @@
     {
       "key": "hxh",
       "title": "القناص",
-      "version": 18,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hxh_v18.zip",
-      "sha256": "3300ba0bd1e7790fd82bda195282695fb8fa64a17b451e96c166398a5ea47f6e",
-      "size_bytes": 837766
+      "version": 19,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/hxh_v19.zip",
+      "sha256": "837af797eca0441c4a6ff532e4f56871b1a331eb3cbb87a7e4c9c4eb1e8e087b",
+      "size_bytes": 1126463
     },
     {
       "key": "ds",
