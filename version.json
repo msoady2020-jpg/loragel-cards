@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 157,
+  "content_version": 158,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -322,6 +322,14 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gam_v7.zip",
       "sha256": "d4dc52be0cc10b91373705b0a94a14c034b7dfa8422f7e16593ec24011d2bd15",
       "size_bytes": 916094
+    },
+    {
+      "key": "op",
+      "title": "ون بيس",
+      "version": 1,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/op_v1.zip",
+      "sha256": "bd1f0a0429a4d9e5aad97982e848bb83e72b9097e184784a78bc890c387e555c",
+      "size_bytes": 3150466
     }
   ]
 }
