@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 201,
+  "content_version": 202,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 196,
@@ -334,10 +334,10 @@
     {
       "key": "db",
       "title": "دراغون بول",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/db_v1.zip",
-      "sha256": "49d81ae81cbe9437c8c63f0024de5e3d617f456962f8f56f73858181b508f8a4",
-      "size_bytes": 3245749
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/db_v2.zip",
+      "sha256": "ef059fa1cfd085c7e76528190b0f2bc6449c343a7779400719bdd5730d9b254f",
+      "size_bytes": 3163185
     },
     {
       "key": "pk",
