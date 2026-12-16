@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 191,
+  "content_version": 192,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 196,
@@ -366,10 +366,10 @@
     {
       "key": "jk",
       "title": "جوجوتسو كايسن",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/jk_v2.zip",
-      "sha256": "182afc21969440343fab7f4902bc78ff9bb91446c3b6fa6c25a44e9c023904e8",
-      "size_bytes": 2154432
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/jk_v3.zip",
+      "sha256": "4b767c374c21638beba025c5d292f5105b936155f92103d850f3d6ba2122fe1d",
+      "size_bytes": 2200414
     },
     {
       "key": "opm",
