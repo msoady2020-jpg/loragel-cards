@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 148,
+  "content_version": 149,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -14,10 +14,10 @@
     {
       "key": "sal",
       "title": "سالي",
-      "version": 7,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sal_v7.zip",
-      "sha256": "e2f200eeb1d87f4cd3395c99eb20e3c68a76df661b2fa8db1b2aabcd9d2221eb",
-      "size_bytes": 1026990
+      "version": 8,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sal_v8.zip",
+      "sha256": "1e887a332f6de395fe78883abfe61961b4c22148a13a704005f4bef9108b7df3",
+      "size_bytes": 1028070
     },
     {
       "key": "nar",
@@ -134,18 +134,18 @@
     {
       "key": "dor",
       "title": "دورورو",
-      "version": 28,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dor_v5.zip",
-      "sha256": "85c58af5a0f9b31711a4dd1ff639dc35a7fc86c5a56dbeada980558dbfd0e641",
-      "size_bytes": 208080
+      "version": 6,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dor_v6.zip",
+      "sha256": "3889e76bdc4c5b2dcc54d0221dd224f4b9dda700c785e8cf997a0b66f2c5b310",
+      "size_bytes": 208943
     },
     {
       "key": "vs",
       "title": "ملحمة فينلاند",
-      "version": 29,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/vs_v5.zip",
-      "sha256": "31e30e7223a8aaa462da3f40b9045fd183080bfdb12385731053165e3263776d",
-      "size_bytes": 1413747
+      "version": 6,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/vs_v6.zip",
+      "sha256": "32f61c419ebc009b209eb8bd4c98624d89a830d769430bebb0617746b50f1191",
+      "size_bytes": 1414781
     },
     {
       "key": "rem",
