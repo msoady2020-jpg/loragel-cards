@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 161,
+  "content_version": 162,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -354,6 +354,14 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bl_v1.zip",
       "sha256": "5c7f33f2d4da682704aa756e655de5c6ca96a82a34c4c827f7377bb6f8b5dc6e",
       "size_bytes": 1843601
+    },
+    {
+      "key": "dn",
+      "title": "ديث نوت",
+      "version": 1,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dn_v1.zip",
+      "sha256": "74bb72a3085c0cda838e7c0af642e5a8a6161db072291b90ea1292c2a208f3fa",
+      "size_bytes": 1200637
     }
   ]
 }
