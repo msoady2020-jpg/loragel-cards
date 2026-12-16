@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 199,
+  "content_version": 200,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 196,
@@ -134,10 +134,10 @@
     {
       "key": "dor",
       "title": "دورورو",
-      "version": 7,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dor_v7.zip",
-      "sha256": "7dc5bbb2c36eeab88fbb44b9611603e0619a80d895ea3ad224e598c09cbfac9c",
-      "size_bytes": 1674651
+      "version": 8,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dor_v8.zip",
+      "sha256": "d11bda79341c36cd652891272e70b5afb09145fbab4ea37cab11b4b9ae6ac4a7",
+      "size_bytes": 1636205
     },
     {
       "key": "vs",
