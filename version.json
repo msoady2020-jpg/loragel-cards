@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 146,
+  "content_version": 147,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -278,10 +278,10 @@
     {
       "key": "mqt",
       "title": "القادة العسكريون",
-      "version": 7,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mqt_v7.zip",
-      "sha256": "56cea6ca432bec5e0e165c6ced843c25f897ded81ba719a5f5a2385f9fc00f8c",
-      "size_bytes": 8828980
+      "version": 8,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mqt_v8.zip",
+      "sha256": "7ce99dfc294a9fc6caed581b94e3e0707621951e5e5c1b9fdf516df0d2c70cd5",
+      "size_bytes": 8830972
     },
     {
       "key": "roman",
