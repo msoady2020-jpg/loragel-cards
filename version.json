@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 155,
+  "content_version": 156,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -94,10 +94,10 @@
     {
       "key": "ang",
       "title": "يحيا أنجيلو",
-      "version": 24,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ang_v7.zip",
-      "sha256": "93d60a51e378fec7cfb8bafa7ab1da5e91d1ffad4ea397255526b17a919ce135",
-      "size_bytes": 792995
+      "version": 25,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ang_v25.zip",
+      "sha256": "09db0cc01b663178fd2b2b5115426f12383f8a226fe0e9f97b2d1eecc69d0387",
+      "size_bytes": 823148
     },
     {
       "key": "gum",
