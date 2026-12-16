@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 180,
+  "content_version": 181,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 196,
@@ -422,10 +422,10 @@
     {
       "key": "inv",
       "title": "الاختراعات",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/inv_v1.zip",
-      "sha256": "0f0ec9ed0440fd5571a4294730548287b491a91b6265f8ae32190cf0d4dfde69",
-      "size_bytes": 2683556
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/inv_v2.zip",
+      "sha256": "f7fda63d1caec982c650a29507fc18d025410962aaf4beadd16ad738c57967aa",
+      "size_bytes": 2701013
     },
     {
       "key": "sea",
