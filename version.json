@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 149,
+  "content_version": 150,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -150,10 +150,10 @@
     {
       "key": "rem",
       "title": "ريمي",
-      "version": 31,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/rem_v7.zip",
-      "sha256": "8316a86cbf5fbb8c951714e30a0663e5958a46ad2ebca40cba8c39927aad3dc9",
-      "size_bytes": 500002
+      "version": 8,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/rem_v8.zip",
+      "sha256": "8726ae3613e4fe193a4be52281973839d18b0976725a192189f5581dfc87848d",
+      "size_bytes": 501514
     },
     {
       "key": "tsu",
