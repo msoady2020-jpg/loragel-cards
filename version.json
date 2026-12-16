@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 179,
+  "content_version": 180,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 196,
@@ -414,10 +414,10 @@
     {
       "key": "food",
       "title": "الأكل",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/food_v1.zip",
-      "sha256": "266ec212bb0ab24a670e3405040293ec0250c664e971dd353cf9ba68ebc8dff7",
-      "size_bytes": 3361358
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/food_v2.zip",
+      "sha256": "9f129bf68c6afd489f05489811b43a36fb009f2a8d3f8d178c5a95042dce6718",
+      "size_bytes": 3373010
     },
     {
       "key": "inv",
