@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 166,
+  "content_version": 167,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -382,10 +382,10 @@
     {
       "key": "mha",
       "title": "ماي هيرو أكاديميا",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mha_v1.zip",
-      "sha256": "abcdea03db3c53032c663191a2176b1ceffeadc06ce51da3852cc7ac976eadb9",
-      "size_bytes": 2773195
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mha_v2.zip",
+      "sha256": "922bf9206be438b9bcea467c5542df201ac7413a10efa2fa53b78537c2b0cfce",
+      "size_bytes": 3065305
     }
   ]
 }
