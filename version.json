@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 168,
+  "content_version": 169,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 195,
@@ -394,6 +394,14 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/cars_v1.zip",
       "sha256": "c174ce6c029759668cf0a8f8c7b784473e5e099834b184cbe931bedf3fe2227b",
       "size_bytes": 2751479
+    },
+    {
+      "key": "space",
+      "title": "الفضاء",
+      "version": 1,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/space_v1.zip",
+      "sha256": "b7cf2ef732fd1bccbeb26015549aeb219bd8131927cf8b3fd828a0697d70ac2d",
+      "size_bytes": 2187217
     }
   ]
 }
