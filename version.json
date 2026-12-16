@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 184,
+  "content_version": 185,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 196,
@@ -342,130 +342,130 @@
     {
       "key": "pk",
       "title": "بوكيمون",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/pk_v1.zip",
-      "sha256": "70142e1a943b62d575d9b2e283e636ba2ef8169a101495425c452d877aaab848",
-      "size_bytes": 1215429
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/pk_v2.zip",
+      "sha256": "60de9a2cada37d8d51ebed58b39962e4010b9149393ae761b209bebcd3d49da1",
+      "size_bytes": 1215432
     },
     {
       "key": "bl",
       "title": "بليتش",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bl_v2.zip",
-      "sha256": "3e437296a956041235a5b26ff0c45fa7fd3af4a867d58ae1e21e1c32e32c62be",
-      "size_bytes": 3084013
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bl_v3.zip",
+      "sha256": "def837b0ac36ec68e0fa4e81b08fd8ca9a7dc30e39d8a712da80f0c23ed8481b",
+      "size_bytes": 3083573
     },
     {
       "key": "dn",
       "title": "ديث نوت",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dn_v1.zip",
-      "sha256": "74bb72a3085c0cda838e7c0af642e5a8a6161db072291b90ea1292c2a208f3fa",
-      "size_bytes": 1200637
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/dn_v2.zip",
+      "sha256": "6a38358dc4e62b2b6fb69cd8b8756f9589b80d01666dc50f6911c2ac13bf4fb2",
+      "size_bytes": 1200584
     },
     {
       "key": "jk",
       "title": "جوجوتسو كايسن",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/jk_v1.zip",
-      "sha256": "09806a2ba132d7415997be8285c76474a8069b40ec6a6d4fce4ca709694cec2a",
-      "size_bytes": 2151536
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/jk_v2.zip",
+      "sha256": "182afc21969440343fab7f4902bc78ff9bb91446c3b6fa6c25a44e9c023904e8",
+      "size_bytes": 2154432
     },
     {
       "key": "opm",
       "title": "ون بنش مان",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/opm_v1.zip",
-      "sha256": "0815a89686742a19c7a0872ac541228a9d24c32612f7ebfc03b980b6ea3ee49f",
-      "size_bytes": 2478402
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/opm_v2.zip",
+      "sha256": "58413269bf9bd75a63edb6f2f6f56c6112472f0c244545db6c58b60d8fd7e291",
+      "size_bytes": 2478099
     },
     {
       "key": "mha",
       "title": "ماي هيرو أكاديميا",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mha_v2.zip",
-      "sha256": "922bf9206be438b9bcea467c5542df201ac7413a10efa2fa53b78537c2b0cfce",
-      "size_bytes": 3065305
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/mha_v3.zip",
+      "sha256": "f2e6f76849784f5385e803b7bffe4d25b6b2edc08e47b4d5ec75f6f35eb2cdae",
+      "size_bytes": 3065355
     },
     {
       "key": "cars",
       "title": "العربيات",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/cars_v1.zip",
-      "sha256": "c174ce6c029759668cf0a8f8c7b784473e5e099834b184cbe931bedf3fe2227b",
-      "size_bytes": 2751479
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/cars_v2.zip",
+      "sha256": "2119af38656890a28023ead0ab54ad57c592c874a3403a373f90db275d433365",
+      "size_bytes": 2750917
     },
     {
       "key": "space",
       "title": "الفضاء",
-      "version": 4,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/space_v4.zip",
-      "sha256": "22f0e2b0b55336c6b98c30d41267b979e2783c284543c6970a29e939917d697a",
-      "size_bytes": 2438468
+      "version": 5,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/space_v5.zip",
+      "sha256": "d7d6ae2fef2e2a58b08acf290f253f871ab4773efb08348d0fcfb402e777bc9e",
+      "size_bytes": 2439449
     },
     {
       "key": "flags",
       "title": "الأعلام",
-      "version": 3,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/flags_v3.zip",
-      "sha256": "6f04ee110bdc486693ba705ef369db038aa641e500c0072ba690c2fe7e928323",
-      "size_bytes": 410198
+      "version": 4,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/flags_v4.zip",
+      "sha256": "1f88f12767891ae85512e377400be86d4c8a7dffc70c921026e80c3476659101",
+      "size_bytes": 415054
     },
     {
       "key": "food",
       "title": "الأكل",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/food_v2.zip",
-      "sha256": "9f129bf68c6afd489f05489811b43a36fb009f2a8d3f8d178c5a95042dce6718",
-      "size_bytes": 3373010
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/food_v3.zip",
+      "sha256": "c405b45bdc6be5f54d45e91afb9f203125f18813ab065132d7641a3a1f059fd1",
+      "size_bytes": 3372702
     },
     {
       "key": "inv",
       "title": "الاختراعات",
-      "version": 3,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/inv_v3.zip",
-      "sha256": "eea26139c2cf0257ffaa5f7c925ba0df1635368aaa5447fa579e57bdcc4d9add",
-      "size_bytes": 2719374
+      "version": 4,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/inv_v4.zip",
+      "sha256": "93df742728dfc595dd62e7a07b2a1c865c70216eb6efb668ab16417975d26a74",
+      "size_bytes": 2719486
     },
     {
       "key": "sea",
       "title": "كائنات البحر",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sea_v1.zip",
-      "sha256": "c99e1e0f8aef2c5acd2a1fee93bc8fe4c6a23628e8679a7bf1f572c55086183f",
-      "size_bytes": 2844866
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sea_v2.zip",
+      "sha256": "8097fc72a837be964abf65d6a673609711f6eee86523bc1c9bcd37c0d2b99a33",
+      "size_bytes": 2845893
     },
     {
       "key": "bird",
       "title": "الطيور",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bird_v1.zip",
-      "sha256": "410861b0097ed3a0b2a24560a0a6c7a1f6d27605038c98d74c5f84000b591164",
-      "size_bytes": 2820382
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bird_v2.zip",
+      "sha256": "b1864546663171a2f2e417e9340dfa0c8031bbca63252a550cd18bdc2b2e1756",
+      "size_bytes": 2819988
     },
     {
       "key": "gem",
       "title": "الأحجار الكريمة",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gem_v1.zip",
-      "sha256": "0f3b302c49e93a9791c7e523d7fa1e100a9247ab7e6b3cec5d4ba7372ee87930",
-      "size_bytes": 2824129
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gem_v2.zip",
+      "sha256": "d4ad887e9a2ab1c07e09bf39c91da4fb5d9522ac38614374aab87256e97cf8ce",
+      "size_bytes": 2824740
     },
     {
       "key": "king",
       "title": "الملوك",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/king_v1.zip",
-      "sha256": "eef584818388d16971b3108675b58cec2559e32ed08a0cf2e0c7afd8e11b22e1",
-      "size_bytes": 3465249
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/king_v2.zip",
+      "sha256": "e8cc70e96de96dbf01a99257f3545d28b15d44f9f1db55ba9a7a9c2a0ab4cb8b",
+      "size_bytes": 3464679
     },
     {
       "key": "poet",
       "title": "الشعراء",
-      "version": 1,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/poet_v1.zip",
-      "sha256": "5739b892622ad9f765f0396586fa2309d681e490d95354179452da1cc93f07b8",
-      "size_bytes": 2632831
+      "version": 2,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/poet_v2.zip",
+      "sha256": "501b69a545e69617896d69affa22c953681ca592ac4d41ff0fd157df8ddcd4ea",
+      "size_bytes": 2633336
     }
   ]
 }
