@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 176,
+  "content_version": 177,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 196,
@@ -426,6 +426,14 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/inv_v1.zip",
       "sha256": "0f0ec9ed0440fd5571a4294730548287b491a91b6265f8ae32190cf0d4dfde69",
       "size_bytes": 2683556
+    },
+    {
+      "key": "sea",
+      "title": "كائنات البحر",
+      "version": 1,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sea_v1.zip",
+      "sha256": "c99e1e0f8aef2c5acd2a1fee93bc8fe4c6a23628e8679a7bf1f572c55086183f",
+      "size_bytes": 2844866
     }
   ]
 }
