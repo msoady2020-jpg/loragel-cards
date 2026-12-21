@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 206,
+  "content_version": 207,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 199,
@@ -454,10 +454,10 @@
     {
       "key": "king",
       "title": "الملوك",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/king_v2.zip",
-      "sha256": "e8cc70e96de96dbf01a99257f3545d28b15d44f9f1db55ba9a7a9c2a0ab4cb8b",
-      "size_bytes": 3464679
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/king_v3.zip",
+      "sha256": "da818ba0351a44a0c9712a08d786133ab4e0276ac6787a9ebafb998f77bbacaa",
+      "size_bytes": 4995765
     },
     {
       "key": "poet",
