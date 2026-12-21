@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 208,
+  "content_version": 209,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 199,
@@ -466,6 +466,14 @@
       "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/poet_v3.zip",
       "sha256": "d2da608db37aa6194a1e2cb5a8d1225379df159993247b02ff8f1624a443a2a0",
       "size_bytes": 3687267
+    },
+    {
+      "key": "ins",
+      "title": "الحشرات",
+      "version": 1,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/ins_v1.zip",
+      "sha256": "f444188259a0ac0a75a1100b67d5511409f490b888607d04b803e5205d4251df",
+      "size_bytes": 2370627
     }
   ]
 }
