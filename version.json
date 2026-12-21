@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 207,
+  "content_version": 208,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 199,
@@ -462,10 +462,10 @@
     {
       "key": "poet",
       "title": "الشعراء",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/poet_v2.zip",
-      "sha256": "501b69a545e69617896d69affa22c953681ca592ac4d41ff0fd157df8ddcd4ea",
-      "size_bytes": 2633336
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/poet_v3.zip",
+      "sha256": "d2da608db37aa6194a1e2cb5a8d1225379df159993247b02ff8f1624a443a2a0",
+      "size_bytes": 3687267
     }
   ]
 }
