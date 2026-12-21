@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 202,
+  "content_version": 203,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 198,
@@ -438,10 +438,10 @@
     {
       "key": "bird",
       "title": "الطيور",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bird_v2.zip",
-      "sha256": "b1864546663171a2f2e417e9340dfa0c8031bbca63252a550cd18bdc2b2e1756",
-      "size_bytes": 2819988
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/bird_v3.zip",
+      "sha256": "724c04ca2d9cff710cefb66fb0ef021fb1e906168b044e456a2990bd68c084e8",
+      "size_bytes": 3828276
     },
     {
       "key": "gem",
