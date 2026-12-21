@@ -3,12 +3,12 @@
   "content_version": 209,
   "content_updated_at": "2026-12-08",
   "app": {
-    "versionCode": 199,
-    "versionName": "5.125.22",
-    "apk_url": "https://github.com/msoady2020-jpg/loragel-cards/releases/download/v5.125.22/cardsinfo_v5.125.22.apk",
-    "sha256": "452f30da1694f9a0bee988dcee8a191e6e762cfc4458f8f93ef595cddfa4d138",
-    "size_bytes": 21930071,
-    "released_at": "2026-12-22T00:10:00+02:00"
+    "versionCode": 200,
+    "versionName": "5.125.23",
+    "apk_url": "https://github.com/msoady2020-jpg/loragel-cards/releases/download/v5.125.23/cardsinfo_v5.125.23.apk",
+    "sha256": "bdc4f47cbeb1b433bc495253b0b3f86b19a32b2c5f50710a3fd0acc52c67b3ff",
+    "size_bytes": 22020251,
+    "released_at": "2026-12-22T00:19:20+02:00"
   },
   "packages": [
     {
