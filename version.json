@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 203,
+  "content_version": 204,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 199,
@@ -446,10 +446,10 @@
     {
       "key": "gem",
       "title": "الأحجار الكريمة",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gem_v2.zip",
-      "sha256": "d4ad887e9a2ab1c07e09bf39c91da4fb5d9522ac38614374aab87256e97cf8ce",
-      "size_bytes": 2824740
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/gem_v3.zip",
+      "sha256": "99fd9e11281a2adb24ddbe42445fa1bce5eedf2987d1fa693aa2849e47190cfc",
+      "size_bytes": 4119576
     },
     {
       "key": "king",
