@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "content_version": 204,
+  "content_version": 205,
   "content_updated_at": "2026-12-08",
   "app": {
     "versionCode": 199,
@@ -430,10 +430,10 @@
     {
       "key": "sea",
       "title": "كائنات البحر",
-      "version": 2,
-      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sea_v2.zip",
-      "sha256": "8097fc72a837be964abf65d6a673609711f6eee86523bc1c9bcd37c0d2b99a33",
-      "size_bytes": 2845893
+      "version": 3,
+      "url": "https://msoady2020-jpg.github.io/loragel-cards/packs/sea_v3.zip",
+      "sha256": "8f41805d35d41108f2e7580ffdc7124aa14440df5a598e139a998b145bae6701",
+      "size_bytes": 4394466
     },
     {
       "key": "bird",
